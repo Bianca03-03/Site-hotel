@@ -1,0 +1,267 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #edd3c5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 999; /* coloca a nav acima de tudo */
+}
+
+nav ul {
+    background-color: #86b499;
+    display: flex;
+    flex-direction: row;   /* já é padrão, mas pode deixar */
+    justify-content: space-around;
+    list-style: none;      /* remove bolinhas */
+}
+
+nav ul li a {
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.bemvindo{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 30px;
+    padding: 10px;
+    padding-top: 260px;
+}
+
+.pousadadolago{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 60px;
+    padding: 20px;
+    padding-bottom: 250px;
+
+}
+
+.home{
+    background-color: rgb(20, 78, 20);
+
+}
+
+.pousadas{
+    background-color: rgb(160, 121, 69);
+}
+.pousadastitulo{
+    padding: 40px;
+}
+
+.conteiner{
+    background-color: rgb(160, 121, 69);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 70px;
+}
+
+.conteiner2{
+    background-color: #1b4235;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 200px;
+}
+
+.conteiner3{
+    background-color: rgb(238, 228, 217);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+
+.box{
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+img{
+    height: 380px;
+    width: 380px;
+    object-fit: cover; /* Ajusta a imagem para cobrir todo o container sem distorção */
+}
+
+.img2{
+    height: 270px;
+    width: 270px;
+    object-fit: cover; /* Ajusta a imagem para cobrir todo o container sem distorção */
+}
+
+.legenda{
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+}
+
+figcaption p{
+color:rgb(120, 86, 41);
+padding: 5px;;
+}
+
+figcaption h2{
+color:rgb(0, 0, 0);
+padding: 5px;
+}
+
+figcaption h1{
+color:rgb(255, 255, 255);
+padding: 5px;
+text-align: center;
+justify-content: center;
+}
+
+.contatos{
+    background-color: #0a5b0a;
+    height: 300px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.entreemcontato{
+    font-size: 30px;
+    color: rgb(146, 97, 36);
+}
+
+.contatosapp{
+    height: 250px;
+    width: 250px;
+}
+
+.contatosapp2{
+    height: 190px;
+    width: 190px;
+}
+
+footer{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #86b499;
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+li img{
+    margin-top: 20px;
+}
+
+img {
+    height: 380px;
+    width: 380px;
+    object-fit: cover;
+    transition: transform 0.4s ease; /* animação suave */
+}
+
+img:hover {
+    transform: scale(1.05); /* zoom leve */
+}
+
+/*TELAS MÉDIAS*/
+
+@media (max-width: 1024px) {
+
+    nav ul li a {
+        padding: 25px; /* diminui o tamanho do menu */
+        font-size: 16px;
+    }
+
+    .pousadadolago {
+        font-size: 40px;
+        padding-bottom: 150px;
+    }
+
+    .bemvindo {
+        font-size: 22px;
+        padding-top: 180px;
+    }
+
+    img, .img2 {
+        width: 200px;
+        height: 200px;
+    }
+
+    .conteiner, 
+    .conteiner2,
+    .conteiner3 {
+        padding: 40px;
+    }
+}
+
+/*TELAS PEQUENAS*/
+@media (max-width: 768px) {
+
+
+    html{
+        font-size: 70%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li a {
+        padding: 18px;
+        font-size: 16px;
+    }
+
+    header {
+        position: relative; /* evita bugs de sobreposição no celular */
+    }
+
+    .bemvindo {
+        font-size: 20px;
+        padding-top: 60px;
+    }
+
+    .pousadadolago {
+        font-size: 30px;
+        padding-bottom: 80px;
+    }
+
+    img, .img2 {
+        width: 200px;
+        height: 200px;
+    }
+
+    .conteiner, 
+    .conteiner2,
+    .conteiner3 {
+        flex-direction: column;
+        padding: 30px;
+    }
+}
+
